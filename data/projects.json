@@ -1,0 +1,39 @@
+[
+  {
+    "id": "project-1",
+    "title": "Developed With AI",
+    "description": "A website fully developed with AI, including games, tools, software, AI chat, and more.",
+    "category": "software",
+    "tech": ["JavaScript", "Node.js", "React"],
+    "thumbnail": "💻",
+    "overview": "A website fully developed with AI, including games, tools, software, AI chat, and more.",
+    "features": [
+      "Games",
+      "Tools",
+      "Software",
+      "AI Chat",
+      "More"
+    ],
+    "github": "No GitHub Repository",
+    "demo": "https://developedwith.ai"
+  },
+  {
+    "id": "project-2",
+    "title": "MercManager",
+    "description": "A web and desktop application for managing your credentials for various games and launchers.",
+    "category": "software",
+    "tech": ["JavaScript", "Node.js", "React", "Electron"],
+    "thumbnail": "💻",
+    "overview": "A web and desktop application for managing your credentials for various games and launchers.",
+    "features": [
+      "Web and desktop application",
+      "Manage your credentials for various games and launchers",
+      "Secure your credentials",
+      "Easy to use",
+      "Free"
+    ],
+    "github": "No GitHub Repository",
+    "demo": "https://themercenary.net/mercmanager"
+  }
+]
+

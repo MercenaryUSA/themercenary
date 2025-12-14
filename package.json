@@ -1,0 +1,16 @@
+{
+  "name": "themercenary-portfolio",
+  "version": "1.0.0",
+  "description": "A sleek, modern, dark-themed personal development portfolio website",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "static-site",
+    "developer"
+  ],
+  "author": "",
+  "license": "MIT"
+}
