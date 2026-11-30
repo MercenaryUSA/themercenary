@@ -102,7 +102,7 @@ Edit `data/projects.json` to add or modify projects:
 }
 ```
 
-Categories: `"software"`, `"websites"`, or `"experimental"`
+Categories: `"games"`, `"software"`, `"websites"`, or `"experimental"`
 
 ### Changing Colors
 
