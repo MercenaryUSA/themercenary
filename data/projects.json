@@ -1,39 +1,22 @@
 [
   {
-    "id": "project-1",
-    "title": "Developed With AI",
-    "description": "A website fully developed with AI, including games, tools, software, AI chat, and more.",
-    "category": "software",
-    "tech": ["JavaScript", "Node.js", "React"],
-    "thumbnail": "💻",
-    "overview": "A website fully developed with AI, including games, tools, software, AI chat, and more.",
+    "id": "drowning-sun",
+    "title": "Drowning Sun",
+    "description": "An arcade shooter for the browser: keep your lamp lit on a black ocean beneath a sinking eclipse.",
+    "category": "experimental",
+    "tech": ["JavaScript", "Three.js", "WebGL 2", "Web Audio API"],
+    "thumbnail": "🌒",
+    "overview": "The sun is sinking, and yours is the last lamp on the water. Drowning Sun is a 3D arcade shooter built with Three.js. Steer, fire, and dash through tide after tide of enemies, skim past shots to charge your flare, and chain quick kills to raise your score multiplier.",
     "features": [
-      "Games",
-      "Tools",
-      "Software",
-      "AI Chat",
-      "More"
+      "Boss fight every fifth tide",
+      "Choose an upgrade between tides",
+      "Score multiplier up to ×9, plus a board of your five best voyages",
+      "Flare charged by near misses and collected embers",
+      "Fully synthesized soundtrack and effects, with no audio files",
+      "Keyboard, mouse, and touch controls",
+      "Adjustable graphics, audio, and screen shake"
     ],
-    "github": "No GitHub Repository",
-    "demo": "https://developedwith.ai"
-  },
-  {
-    "id": "project-2",
-    "title": "MercManager",
-    "description": "A web and desktop application for managing your credentials for various games and launchers.",
-    "category": "software",
-    "tech": ["JavaScript", "Node.js", "React", "Electron"],
-    "thumbnail": "💻",
-    "overview": "A web and desktop application for managing your credentials for various games and launchers.",
-    "features": [
-      "Web and desktop application",
-      "Manage your credentials for various games and launchers",
-      "Secure your credentials",
-      "Easy to use",
-      "Free"
-    ],
-    "github": "No GitHub Repository",
-    "demo": "https://themercenary.net/mercmanager"
+    "github": "https://github.com/MercenaryUSA/drowning-sun",
+    "demo": ""
   }
 ]
-
