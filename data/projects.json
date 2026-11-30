@@ -38,5 +38,24 @@
     "github": "https://github.com/MercenaryUSA/MercIt",
     "demo": "",
     "download": "downloads/MercIt.exe"
+  },
+  {
+    "id": "the-meat-locker",
+    "title": "The Meat Locker",
+    "description": "A gory physics sandbox for the browser. Contains extreme cartoon violence.",
+    "category": "experimental",
+    "tech": ["JavaScript", "Three.js", "WebGL", "Vite"],
+    "thumbnail": "🥩",
+    "overview": "Specimen 13 was grown in a vat, has no soul, and can be regrown as often as you like. The Meat Locker is a 3D ragdoll sandbox with a voxel-based body that comes apart layer by layer, and forty-one ways to do it. Contains extreme cartoon-physics gore, all of it fictional. For mature audiences.",
+    "features": [
+      "41 tools, from brass knuckles and a katana to a railgun and a singularity",
+      "Voxel-based body with layered, physics-driven damage",
+      "Ragdoll physics with chains you can toggle",
+      "Live heart monitor, blood, and pain readouts",
+      "Combo scoring with a saved best score",
+      "Slow motion and a free orbit camera"
+    ],
+    "github": "https://github.com/MercenaryUSA/the-meat-locker",
+    "demo": "games/the-meat-locker/"
   }
 ]
