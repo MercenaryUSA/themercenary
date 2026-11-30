@@ -46,8 +46,10 @@
     "category": "games",
     "tech": ["JavaScript", "Three.js", "WebGL", "Vite"],
     "thumbnail": "🥩",
-    "overview": "Specimen 13 was grown in a vat, has no soul, and can be regrown as often as you like. The Meat Locker is a 3D ragdoll sandbox with a voxel-based body that comes apart layer by layer, and fifty-one ways to do it. Contains extreme cartoon-physics gore, all of it fictional. For mature audiences.",
+    "overview": "The specimens are adult bodies grown in vats. They have no souls and can be regrown as often as you like. The Meat Locker is a 3D ragdoll sandbox with a voxel-based body that comes apart layer by layer, and fifty-one ways to do it. Contains extreme cartoon-physics gore, all of it fictional. For mature audiences.",
     "features": [
+      "Two selectable specimens, Specimen 13 (male) and Specimen 14 (female)",
+      "Six environments: Meat Locker, Operating Theatre, Catacombs, Foundry, Slaughter Barn, and The Hive",
       "51 tools, from brass knuckles and a katana to a railgun and a singularity",
       "Voxel-based body with layered, physics-driven damage",
       "Ragdoll physics with chains you can toggle",
