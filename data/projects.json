@@ -18,5 +18,25 @@
     ],
     "github": "https://github.com/MercenaryUSA/drowning-sun",
     "demo": "games/drowning-sun/"
+  },
+  {
+    "id": "mercit",
+    "title": "MercIt",
+    "description": "Fast, keyboard-first screen capture and annotation for Windows.",
+    "category": "software",
+    "tech": ["Rust", "Win32", "DXGI", "Direct2D"],
+    "thumbnail": "📸",
+    "overview": "Press a shortcut, drag a region, mark it up or redact what's sensitive, and press Enter: the image is on your clipboard and you're back in your app. MercIt is a native 64-bit Windows app written in Rust that runs from the system tray. It's a single portable exe with no installer and no admin rights needed.",
+    "features": [
+      "Capture a region, a monitor, or the active window with global shortcuts",
+      "Draw with pen, line, arrow, rectangle, ellipse, text, and highlighter tools",
+      "Blur, pixelate, or solidly redact parts of a capture",
+      "Copy to the clipboard or save as PNG or JPEG",
+      "Customizable shortcuts, with light and dark themes",
+      "No network access, telemetry, or screenshot history"
+    ],
+    "github": "https://github.com/MercenaryUSA/MercIt",
+    "demo": "",
+    "download": "downloads/MercIt.exe"
   }
 ]
