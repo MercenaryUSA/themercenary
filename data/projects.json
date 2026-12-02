@@ -40,6 +40,29 @@
     "download": "downloads/MercIt.exe"
   },
   {
+    "id": "mercmanager",
+    "title": "MercManager",
+    "description": "A local, encrypted manager for your game account logins on Windows.",
+    "category": "software",
+    "tech": ["Electron", "React", "JavaScript", "Vite"],
+    "thumbnail": "🔐",
+    "overview": "If you juggle several accounts across different games, MercManager keeps every login in one place, sorted by game. Usernames and passwords are encrypted with AES-256-GCM, and the key is locked to your Windows account, so the data stays on your PC. Copy a login with one shortcut, and the clipboard clears itself afterwards.",
+    "features": [
+      "Organize accounts by game, with favorites and drag-to-reorder",
+      "Usernames and passwords encrypted with AES-256-GCM, with the key protected by Windows",
+      "One-click copy of usernames and passwords, with the clipboard cleared after a set time",
+      "Search every account, and filter with colored tags",
+      "Select several accounts to tag, favorite, move, or delete them at once",
+      "Warnings for duplicate usernames within a game",
+      "Optional profile links per game, such as Rocket League stat trackers",
+      "Password-protected export and import for moving to a new computer",
+      "Backups on demand and before every import, and recovery from a saved copy if a file is damaged",
+      "Light and dark themes, accent colors, and keyboard shortcuts"
+    ],
+    "demo": "",
+    "download": "https://github.com/MercenaryUSA/themercenary/releases/download/mercmanager-v1.0.0/MercManager-Setup-1.0.0.exe"
+  },
+  {
     "id": "the-meat-locker",
     "title": "The Meat Locker",
     "description": "A gory physics sandbox for the browser. Contains extreme cartoon violence.",
