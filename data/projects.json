@@ -63,6 +63,28 @@
     "download": "https://github.com/MercenaryUSA/themercenary/releases/download/mercmanager-v1.0.0/MercManager-Setup-1.0.0.exe"
   },
   {
+    "id": "sandy-shores",
+    "title": "Sandy Shores",
+    "description": "A sunny sandcastle sandbox for the browser: pour, pack, carve, and decorate by the sea.",
+    "category": "games",
+    "tech": ["JavaScript", "Three.js", "WebGL", "Web Audio API"],
+    "thumbnail": "🏖️",
+    "overview": "Sandy Shores is a relaxed 3D sandbox for building sandcastles on the beach. Dry sand slides into soft piles, but wet and pack it and it holds steep walls you can carve into doors, windows, and steps. Stamp towers and spires from molds, raise battlements, dig a moat deep enough for sea water to seep in, then finish it off with flags and shells.",
+    "features": [
+      "Ten tools: Pour Sand, Dig, Smooth, Flatten, Wet & Pack, Crumble, Carve, Wall, Molds, and Decorate",
+      "Sand that slides when dry and holds steep walls once packed",
+      "Ten stackable molds, from buckets and towers to spires, domes, stairs, stars, and hearts",
+      "Moats that fill with sea water when you dig deep enough",
+      "Decorations: flags, shells, starfish, pebbles, and parasols",
+      "Your castle saves automatically, or remix the showcase castle from the main menu",
+      "Banner planes, a parasail, sailboats, and gulls passing by",
+      "Synthesized waves and seaside sounds, with no audio files",
+      "Undo, adjustable tool sizes, and number-key shortcuts",
+      "Mouse, keyboard, and touch controls"
+    ],
+    "demo": "games/sandy-shores/"
+  },
+  {
     "id": "the-meat-locker",
     "title": "The Meat Locker",
     "description": "A gory physics sandbox for the browser. Contains extreme cartoon violence.",

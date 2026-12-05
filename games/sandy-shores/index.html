@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Sandy Shores</title>
+  <link rel="stylesheet" href="./src/style.css" />
+  <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏖️</text></svg>" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div id="vignette"></div>
+
+  <div id="loader"><div class="loader-sun"></div><p>Raking the beach…</p></div>
+
+  <section id="menu">
+    <div class="menu-card">
+      <div class="logo-wrap">
+        <div class="logo-sun"></div>
+        <h1 class="logo"><span>Sandy</span><span>Shores</span></h1>
+      </div>
+      <p class="tagline">A sunny little sandcastle sandbox by the sea</p>
+      <div class="menu-buttons">
+        <button id="btn-new" class="btn primary">Start Building</button>
+        <button id="btn-continue" class="btn" hidden>Continue My Castle</button>
+        <button id="btn-remix" class="btn">Remix This Castle</button>
+        <button id="btn-help" class="btn ghost">How to Play</button>
+      </div>
+    </div>
+    <p class="menu-foot">Sound on for waves, gulls &amp; a passing plane or two</p>
+  </section>
+
+  <div id="hud" class="hidden">
+    <div id="brand">Sandy Shores</div>
+    <nav id="toolbar" class="glass"></nav>
+    <div id="topbar" class="glass"></div>
+    <div id="panel" class="glass"></div>
+    <div id="hint"></div>
+  </div>
+
+  <div id="help" class="modal hidden">
+    <div class="modal-card glass">
+      <h2>How to play</h2>
+      <div class="help-grid">
+        <div><b>Sculpt</b><span>Left-click &amp; drag on the sand with any tool</span></div>
+        <div><b>Look around</b><span>Right-drag to orbit · scroll to zoom · middle-drag or WASD to move</span></div>
+        <div><b>Pack it</b><span>Dry sand slides into soft piles. <i>Wet &amp; Pack</i> it and it holds steep walls you can carve</span></div>
+        <div><b>Molds</b><span>Stamp buckets, towers, spires and more. Click on top of a shape to stack. <kbd>R</kbd> rotates</span></div>
+        <div><b>Moats</b><span>Dig deep enough and sea water seeps in</span></div>
+        <div><b>Shortcuts</b><span><kbd>1</kbd>–<kbd>0</kbd> tools · <kbd>[</kbd> <kbd>]</kbd> size · <kbd>Ctrl</kbd>+<kbd>Z</kbd> undo · <kbd>H</kbd> hide the interface</span></div>
+        <div><b>Touch</b><span>One finger sculpts, two fingers orbit and pinch to zoom</span></div>
+      </div>
+      <button id="help-close" class="btn primary">Got it</button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
